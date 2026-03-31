@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0">
+    <title>Cardápio Simples</title>
+    <style>
+
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f4f4f4;
+    }
+
+    .tabela-comida {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+        border-collapse: collapse;
+        background-color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .tabela-comida th, .tabela-comida td {
+        text-align: left;
+        padding: 15px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .tabela-comida th {
+        background-color: #f8f8f8;
+        color: #333;
+    }
+
+    .tabela-comida img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    @media (max-width: 600px) {
+        .tabela-comida thead {
+            display: none;
+        }
+        .tabela-comida tr {
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+        }
+        .tabela-comida td {
+            text-align: right;
+            position: relative;
+            padding-left: 50%;
+        }
+         .tabela-comida td::before {
+            content: attr(data-label);
+            position: absolute;
+            left: 10px;
+            font-weight: bold;
+        }
+    }
+</style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Cardápio Simples</h2>
+
+    <table class="tabela-comida">
+        <thead>
+            <tr>
+                <th>Imagem</th>
+                <th>Prato</th>
+                <th>Descrição</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+               <td><img src="img/hamburguer.jpg"></td>
+               <td>Hambúrguer Artesanal</td>
+               <td>Pão, carne 180g, queijo e molho especial.</td>
+               <td>R$ 35,00</td>
+           </tr>
+           <tr>
+              <td><img src="img/pizza.jpg"></td>
+              <td>Pizza Margherita</td>
+              <td>Molho, mussarela, tomate e manjericão.</td>
+              <td>R$ 50,00</td>
+          </tr>
+          <tr>
+
+            <td><img src="img/salada.jpg"></td>
+            <td>Salada Verde</td>
+            <td>Alface, molho caesar e frango.</td>
+            <td>R$ 28,00</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

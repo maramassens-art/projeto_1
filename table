@@ -1,0 +1,44 @@
+<html> - elemento raiz do documento html;
+<head> - informações e configurações da página;
+<title> - título exibido na aba do navegador;
+<meta> - metadados (charset, viewport, SEO);
+<body> - conteúdo visível ao usuário;
+
+Textos e conteúdos básicos
+<h1> até <h6> - títulos e subtítulos.
+<p> - parágrafo;
+<br> - quebra de linha;
+<hr> - linha horizontal (separador);
+<strong> - texto com enfase forte (similar ao negrito);
+<em> - enfase leve (similar ao itálico);
+<span> - conteiner genérico
+
+Listas
+<ul> - lista não ordenada;
+<ol> - lista ordenada;
+<d1> - lista de definição;
+<Ii> - item da lista (não ordenadas,ordenadas e de definição);
+
+Tabelas
+<table> - tabela;
+<tr> - linha;
+<th> - célula de cabeçalho;
+<td> - célula de dados (coluna);
+<thead> - cabeçalho da tabela;
+<tbody> - corpo;
+<tfoot> - rodapé;
+<colspan> - mescla colunas;
+<rowspan> - mescla linhas;
+
+Formulários
+<form> - formulário;
+<table> - rótulo do campo;
+<button> - botão de ação;
+<input> - entrada de dados;
+--text;
+--number;
+--email;
+--password;
+--date;
+--radio;
+--checkbox;

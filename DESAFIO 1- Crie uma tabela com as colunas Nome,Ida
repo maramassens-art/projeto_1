@@ -1,0 +1,145 @@
+DESAFIO 1- Crie uma tabela com as colunas Nome,Idade,Curso,contendo pelo menos quatro alunos.
+
+<td>Mara</td
+<td>14</td>
+<table>
+</table>
+<tr>
+<th>Programaçãó<th>
+
+<td>Daniele</td>
+<td>16</td>
+<table>
+</table>
+<tr>
+<th>Programação</th>
+
+
+DESAFIO 2- TABELA DE PRODUTOS
+
+Crie uma tabela de produtos com Nome,categoria,e preço. A tabela deve possuir cabeçalho,corpo e rodapé com a frase valores sujeito e alteração.
+REGRAS:
+-utilizar thead,body,etfoot;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 3-TABELA COM TÍTULO MESCLADO
+crie uma tabela aonde a primeira linha seja um título geral ocupando todas as colunas. Abaixo do título devem existir pelo menos tres colunas de dado.
+REGRA:
+-utilizar colspan.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 4-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 6-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 7-Formulário com opções de escolha
+
+crie um formulário contendo um grupo de opções para sexo e um grupo de opções para interesses pessoais.
+REGRA:
+-utilizar radio e checkbox
+-cada opção deve possuir rótulo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 8-Formulário com lista de seleção
+
+crie um formulário com campo para nome,uma lista para escolha de curso e um botão de envio.
+REGRAS:
+-utilizar select e option
+-Definir uma opção inicial
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DESAFIO 9-Página com tabela e formulário
+crie uma página contendo uma tabela com dados de alunos e, abixo, um formulário para
+cadastrar um novo aluno.
+REGRAS:
+-utlizar apenas HTML
+-código organizado e legivel
